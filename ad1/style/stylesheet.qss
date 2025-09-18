@@ -1,0 +1,10 @@
+QDialog  #LoginDialog,
+
+
+#err_tip[state='normal']{
+    color:greem;
+}
+
+#err_tip[state='err']{
+    color:red;
+}
